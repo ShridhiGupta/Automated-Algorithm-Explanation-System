@@ -1,4 +1,4 @@
- Automated Algorithm Explanation System
+# Automated Algorithm Explanation System
 
 ## Overview
 The **Automated Algorithm Explanation System** is an automation-driven platform designed to generate **structured, step-by-step explanations** for algorithmic problems. The system integrates **LLM-based reasoning** with **workflow automation (n8n)** to provide **on-demand, asynchronous algorithm explanations** through email and other interfaces.
